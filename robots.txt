@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://factpulselive.github.io/factpulselive/data/sitemap.xml
